@@ -1,3 +1,5 @@
+
+
 # mortise
 a lock service with single node redis and fencing token
 
@@ -8,7 +10,7 @@ a lock service with single node redis and fencing token
 [![GolangCI](https://golangci.com/badges/github.com/FelixSeptem/mortise.svg)](https://golangci.com/r/github.com/FelixSeptem/mortise)
 
 ### Install
-```go
+```bash
 go get -u github.com/FelixSeptem/mortise
 ```
 
